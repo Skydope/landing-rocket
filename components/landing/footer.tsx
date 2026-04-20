@@ -15,7 +15,7 @@ export function Footer() {
             <img 
               src="/icon.png" 
               alt="Rocket Updater logo" 
-              className="w-8 h-8"
+              className="w-16 h-16 mb-4"
             />
             <div>
               <div className="font-semibold text-foreground">Rocket Updater</div>

@@ -1,0 +1,31 @@
+<svg width="400" height="400" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cBody" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#7B2FFF"/><stop offset="100%" stop-color="#1A0AFF"/></linearGradient>
+    <linearGradient id="cNose" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#00F0FF"/><stop offset="100%" stop-color="#7B2FFF"/></linearGradient>
+    <linearGradient id="cF1" x1="100%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#FFD200"/><stop offset="55%" stop-color="#FF4500"/><stop offset="100%" stop-color="#FF005A"/></linearGradient>
+    <linearGradient id="cF2" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="100%" stop-color="#FFD200"/></linearGradient>
+  </defs>
+  <g transform="translate(200,200) rotate(-45) scale(2.2)">
+    <ellipse cx="0" cy="58" rx="18" ry="38" fill="url(#cF1)" opacity="0.9"/>
+    <ellipse cx="0" cy="55" rx="10" ry="26" fill="#FF5500" opacity="0.75"/>
+    <ellipse cx="0" cy="52" rx="5.5" ry="16" fill="url(#cF2)"/>
+    <ellipse cx="0" cy="50" rx="2.5" ry="8" fill="#FFFFFF" opacity="0.95"/>
+    <path d="M-10,20 C-10,26 -28,44 -30,54 C-22,49 -12,40 -10,36 Z" fill="#5010CC"/>
+    <path d="M10,20 C10,26 28,44 30,54 C22,49 12,40 10,36 Z" fill="#5010CC"/>
+    <rect x="-10" y="-8" width="20" height="52" rx="4" fill="url(#cBody)"/>
+    <rect x="-10" y="-8" width="2" height="52" rx="1" fill="#00F0FF" opacity="0.4"/>
+    <rect x="8" y="-8" width="2" height="52" rx="1" fill="#7B2FFF" opacity="0.35"/>
+    <line x1="-8" y1="14" x2="8" y2="14" stroke="#00F0FF" stroke-width="0.6" opacity="0.4"/>
+    <line x1="-8" y1="30" x2="8" y2="30" stroke="#00F0FF" stroke-width="0.6" opacity="0.4"/>
+    <path d="M0,-54 C-2,-30 -10,-12 -10,-8 L10,-8 C10,-12 2,-30 0,-54 Z" fill="url(#cNose)"/>
+    <path d="M0,-54 C-2,-30 -10,-12 -10,-8" fill="none" stroke="#00F0FF" stroke-width="0.8" opacity="0.5"/>
+    <path d="M0,-54 C2,-30 10,-12 10,-8" fill="none" stroke="#7B2FFF" stroke-width="0.8" opacity="0.4"/>
+    <circle cx="0" cy="6" r="9" fill="#0A0020" stroke="#00F0FF" stroke-width="1.5"/>
+    <circle cx="0" cy="6" r="5.5" fill="none" stroke="#7B2FFF" stroke-width="0.8" opacity="0.6"/>
+    <circle cx="0" cy="6" r="3" fill="#7B2FFF"/>
+    <circle cx="0" cy="6" r="1.4" fill="#00F0FF"/>
+    <circle cx="-2" cy="3.5" r="1.2" fill="#FFFFFF" opacity="0.55"/>
+    <circle cx="0" cy="-54" r="1.5" fill="#FFFFFF" opacity="0.9"/>
+    <circle cx="0" cy="-54" r="3" fill="#00F0FF" opacity="0.3"/>
+  </g>
+</svg>

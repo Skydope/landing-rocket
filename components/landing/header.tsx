@@ -19,7 +19,7 @@ export function Header() {
           <img 
             src="/icon.png" 
             alt="Rocket Updater logo" 
-            className="w-8 h-8"
+            className="w-12 h-12 mb-2"
           />
           <span className="font-bold text-foreground">Rocket Updater</span>
         </a>

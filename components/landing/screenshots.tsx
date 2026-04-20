@@ -7,7 +7,7 @@ import { Monitor, RefreshCw, Settings } from "lucide-react"
 const screenshots = [
   {
     id: "main",
-    image: "/screenshots/main-view.jpg",
+    image: "/screenshots/main-view.png",
     icon: Monitor,
   },
   {

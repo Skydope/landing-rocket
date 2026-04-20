@@ -106,7 +106,7 @@ export function Comparison() {
                   >
                     <div className="flex flex-col items-center gap-1">
                       {tool === 'rocket' && (
-                        <img src="/icon.png" alt="Rocket Updater" className="w-6 h-6 mb-1" />
+                        <img src="/icon.png" alt="Rocket Updater" className="w-12 h-12 mb-1" />
                       )}
                       {t.comparison.tools[tool]}
                     </div>
